@@ -1,0 +1,260 @@
+@font-face {
+  font-family: Roboto;
+  src: url("../webfonts/Roboto/static/Roboto-Regular.ttf") format("truetupe");
+}
+
+@font-face {
+  font-family: Quicksand;
+  src: url("../webfonts/Quicksand/static/Quicksand-Bold.ttf") format("woff");
+}
+:root {
+  --body-font: "Roboto , sans-serif";
+  --heading-font: "Roboto , sans-serif";
+  --maim-color: #364153;
+  --second-color: color-mix(in oklab, var(--can-color) 10%, transparent);
+  --secw-color: color-mix(in oklab,#fb2c36 10%, #ff6900);
+  --gray-color: #747579;
+  --white-color: #fff;
+  --can-color: #ea580c;
+  --dry-color: #fb923c;
+  --layal-color: #d1d5dc;
+  --opat-color: #4a5565;    
+  --pop-color: #99a1af;
+  --gog-color: #1e2939;
+  --pak-color: #2b7fff;
+  --ment-size: 1em;
+  --you-size: 1.25em;
+  --base-size: 3.75rem;
+  --sccan-size: 3em;
+  --font-wieght: 900;
+  --bont-wieght: 500;
+  --opl-weight: 700;
+  --line-height: 1.25;
+  --ear-size: 0.95em;
+  --color-mef:#c2410c;
+  --faev-color:#7c2d12;  
+}
+.font-roboto {
+  font-family: var(--body-font);
+}
+
+.font-quicksand {
+  font-family: var(--heading-font);
+}
+
+body{
+  padding-top: 100px;
+}
+/* ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️ */
+/* ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️ */
+
+
+/*///////navbar////*/
+.hand{
+  color:#7f22fe;
+}
+.hany{
+  background-color:#7f22fe;
+  margin-left: 13em;
+}
+.hanm{
+  font-size: small;
+  font-weight: 360;
+}
+.hanb{
+  line-height: .4;
+  padding-top: 0.7em;
+}
+.halo:hover{
+    padding: .4em;
+    border-radius: 0.6em;
+    background-color: #e9ecef;
+    .mear{
+      color: #3f434d;
+    }
+}
+.halo{
+    padding: .4em;
+    border-radius: 0.6em;
+    margin-top: 1em;
+    .mear{
+      color: #6a7282;
+    }
+}
+.alix{
+  max-width: 3%;
+  border-radius: .5em;
+  margin-right: 9em;
+}
+.hanw{
+  background-color:#7f22fe;
+  font-weight: 500;
+  border: antiquewhite;
+  padding: .6em;
+  transition: all 0.3s ease;
+}
+.hanw:hover{
+transform: translateY(-4px);
+box-shadow: 0px 22px 24px -12px #7f22fe;
+}
+
+
+/*////////section 1/////*/
+.box{
+  padding: 1.2em;
+  display: flex;
+  border-radius: 1em;
+  align-items: center;
+}
+
+.dan{
+width:43px;
+height:43px;
+}
+.avb{
+width:50px;
+height:50px;
+}
+.dan.ad{
+background-color: #0e4ed9;
+}
+.dan.an{
+  background-color:color-mix(in srgb, #ffb900 50%, #ff6900 50%);  
+}
+.dan.av{
+  background-color:color-mix(in srgb, #e7000b 50%,#ff2056 50%);
+}
+
+/*////////section 2/////*/
+
+.kasj,.satsb{
+  font-size: .7em;
+}
+.asdsa{
+  background-color: #dbeafe;
+  color: #1447e6;
+}
+.assda{
+  background-color: #fff1f2;
+}
+.asmn{
+  background-color: #f6f4fc;
+  color: #7f22fe;
+}
+.mans:hover{
+  background-color: #d6cff7;
+}
+.asmn.asd{
+  background-color:#e7f6ef;
+  color:  #009966;
+}
+.asmn.asd:hover{
+  background-color:#c9fae1;
+}
+.asmn.masnh{
+  background-color:#fffbeb;
+  color: #ffb900;
+}
+.asmn.masnh:hover{
+  background-color:#f5ecc9;
+}
+.asmn.mansg{
+  background-color: #fff1f2;
+  color:#ff2056;
+}
+.asmn.mansg:hover{
+  background-color: #ffcbce;}
+.asmn.mansk{
+  background-color:#fbf9fa;
+  color:#6a7282;
+}
+.asmn.mansk:hover{
+  background-color:#f5f4ff;
+color: #4f39f6;}
+.asmn.mansk.ad:hover{
+  background-color:#fff1f2;
+color: #ec003f;}
+.asgh{
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+.mans{
+  margin-right: 5.4em;
+}
+.hasbsd i{
+  font-size: .8em;
+}
+.hasbsd{
+  /* padding-block: .6em; */
+  background-color: 
+  color-mix(in oklab,#fbf9fa 80%, transparent);
+  border:1px solid #dedede;
+}
+.box{
+  transition: all 0.3s ease;
+}
+.jakl{
+  border:1px solid #dedede;
+  border-radius: 1em;
+  transition: all 0.3s ease;
+}
+.jakl:hover,.box:hover{
+  box-shadow: 19px 32px 35px -13px rgba(216,208,208,0.99);
+}
+
+.camsdw {
+  display: flex;
+  flex-direction: column;
+  
+}
+.maj{
+  border: 1px solid white;
+  background: #ffb900;
+  border-radius: 2em;
+  width: 1em;
+  height: 1em;
+  
+}
+.map{
+  font-size: .5em;
+}
+
+.fav-star {
+  position: absolute;
+  top: -6px;       
+  right: -6px;     
+  width: 23px;
+  height: 23px;
+  background: #ffb900;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+}
+.fav-star.mk {
+  top: 34px;
+background-color: #e7000b;} 
+.fav-star i {
+  font-size: 8px;
+  color: white;
+}
+
+
+textarea{
+  resize: none;
+  height: 60px;
+}
+
+
+#favoritesSidebar .card-body,
+#emergencySidebar .card-body {
+  max-height: 280px;    
+  overflow-y: auto;
+}
+
+
+section{
+  background-color: #f8fafc;
+}
+
